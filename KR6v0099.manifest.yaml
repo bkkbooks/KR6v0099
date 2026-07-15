@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0099/v1
 canonical_location: https://kanripo.org/bkk/KR6v0099/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 梁朝傅大士頌金剛經
   identifiers:
@@ -21,9 +21,9 @@ editions:
 - short: ZW
 assets:
   parts:
-  - {seq: 1, filename: KR6v0099_001.yaml, hash: 'sha256:dac2c0035931fb3601fda94746c73668b6d923830e632c07b5843757a2e32b51'}
+  - {seq: 1, filename: KR6v0099_001.yaml, hash: 'sha256:8bd275349d100d53bde07b45ae8467c0b2d29d9a6cdbb77f47d59f1da0579ec0'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0099_001.markers.yaml, hash: 'sha256:e87738ffdee12ea8a12254b91c60d95d2778dc330f351d2684d9457e9e88cd4e'}
+  - {seq: 1, role: markers, filename: assets/KR6v0099_001.markers.yaml, hash: 'sha256:587e1ffc9f451a9544c0ea4a7e74ee5ce217b1fa4b3420d01040978a831d72c5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -475,4 +475,7 @@ table_of_contents:
   label: 心中心真言
   type: mulu
   level: 1
-hash: sha256:4759ceb2b862f6b3680481f149cead1e69b467cc0915cccfea2537ff9c93ef84
+hash: sha256:0292ab08f5610c9af25dc0ff3aa47a3883aceda686ec5741aa26a9c805a86387
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
